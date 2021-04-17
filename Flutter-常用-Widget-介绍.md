@@ -121,7 +121,7 @@ Row _expandedRow3() {
 
 
 
-####3. Wrap
+#### 3. Wrap
 
 ##### 3.1 Wrap Demo 示意图
 
@@ -148,7 +148,7 @@ Wrap horizontalWrap(int index) {
 
 
 
-####4. AnimatedContainer
+#### 4. AnimatedContainer
 
 ##### 4.1 AnimatedContainer 执行动画前示意图
 
@@ -183,7 +183,7 @@ AnimatedContainer(
 
 
 
-####5. Opacity
+#### 5. Opacity
 
 ##### 5.1 Opacity 的不透明度
 
@@ -238,7 +238,7 @@ AnimatedOpacity(
 
 
 
-####7. FutureBuilder
+#### 7. FutureBuilder
 
 ##### 7.1 FutureBuilder 效果图
 
@@ -279,7 +279,7 @@ builder: (BuildContext context, AsyncSnapshot snapshot) {
 
 
 
-####8. FloationgActionButton 
+#### 8. FloationgActionButton 
 
 ##### 8.1 居中 FloatingActionButton 效果
 
