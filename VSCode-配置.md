@@ -1,0 +1,2 @@
+- [Web 开发中快速配置 VS Code](https://chinese.freecodecamp.org/news/how-to-set-up-vs-code-for-web-development/)
+- [史上最全vscode配置使用教程](https://zhuanlan.zhihu.com/p/113222681)
