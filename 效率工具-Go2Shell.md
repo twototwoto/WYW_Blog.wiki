@@ -31,3 +31,6 @@ Go2Shell 打开访问文件方式可配置为通过**系统终端**或 **iTerm**
 - [macOS 上 Go2Shell 下载、安装和配置使用](https://blog.devhitao.com/2020/11/27/go2shell/)
 - [go2shell失效 finder的toolbar上找不到快捷图标的方法](https://juejin.cn/post/6904454394914291725)
 
+## # 其他相关网址
+- [在 Mac 上获取文件、文件夹和磁盘信息](https://support.apple.com/zh-cn/guide/mac-help/mchlp1774/mac)
+
