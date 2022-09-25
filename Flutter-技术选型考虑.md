@@ -7,10 +7,21 @@
 # # 网络库
 # # 加解密
 # # 数据存储
+
+## 插件
+
+- [get_storage](https://pub.dev/packages/get_storage)
+- [flutter_secure_storage](https://pub.dev/packages/flutter_secure_storage)
+
 # # 状态管理
 # # 路由跳转
 # # 稳定性
 # # UI 布局考虑
+## loading
+### 插件
+
+- [flutter_easyloading](https://pub.dev/packages/flutter_easyloading)
+
 # # 提效插件
 ## [GetX Snippets](https://marketplace.visualstudio.com/items?itemName=get-snippets.get-snippets)
 GetX Snippets：输入少量字母，自动提示选择后，可生成常用的模板代码
