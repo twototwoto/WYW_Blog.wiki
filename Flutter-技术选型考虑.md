@@ -6,6 +6,7 @@
 
 # # 网络库
 # # 加解密
+- [encrypt](https://pub.dev/packages/encrypt) 支持 RSA、AES 等加解密
 # # 数据存储
 
 ## 插件
