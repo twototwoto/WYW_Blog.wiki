@@ -15,6 +15,8 @@
 - [flutter_secure_storage](https://pub.dev/packages/flutter_secure_storage)
 
 # # 状态管理
+- [getx](https://pub.dev/packages/get)
+- [provider](https://pub.dev/packages/provider)
 # # 路由跳转
 # # 稳定性
 # # UI 布局考虑
