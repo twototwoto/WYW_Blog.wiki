@@ -1,5 +1,6 @@
 ## 使用 GetX 注意事项
 
+### Get.arguments
 注意需要使用 Get.arguments，而不是Get.arguments()。
 
 否则会出现的一些报错。如
@@ -10,6 +11,9 @@ Class 'String' has no instance method 'call'.
 Receiver: "argumentsValue"
 Tried calling: call()
 ```
+
+### 触发组件更新的方式
+组件对应的Rx 数据更新时除了直接修改 xxx.value，还可通过触发相应 Rx 类型数据的 update,refresh 方式触发数据更新，组件会响应式同步更新。
 
 ## GetX 参考学习资源
 - GetX 修改主题：[Flutter dynamic themes in 3 lines!](https://medium.com/swlh/flutter-dynamic-themes-in-3-lines-c3b375f292e3)
