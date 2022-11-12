@@ -213,3 +213,16 @@ Total pre-main time: 245.15 milliseconds (100.0%)
 - [抖音研发实践：基于二进制文件重排的解决方案 APP启动速度提升超15%](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247485101&idx=1&sn=abbbb6da1aba37a04047fc210363bcc9&scene=21&token=2051547505&lang=zh_CN#wechat_redirect)
 - [手淘架构组最新实践 | iOS基于静态库插桩的⼆进制重排启动优化](https://www.jiqizhixin.com/articles/2020-01-07-4)
 - [App 二进制文件重排已经被玩坏了](https://yulingtianxia.com/blog/2019/09/01/App-Order-Files/)
+
+#### 其他启动相关文章
+- [iOS 和 iPadOS 设备启动过程](https://support.apple.com/zh-cn/guide/security/secb3000f149/web)
+- [iOS App从点击到启动](https://www.jianshu.com/p/231b1cebf477)
+- [深入理解iOS App的启动过程](https://blog.csdn.net/hello_hwc/article/details/78317863)
+- [iOS App启动优化（一）—— 了解App的启动流程](https://juejin.cn/post/6844903968837992461)
+- [系统启动时间](https://blog.csdn.net/wadahana/article/details/50315089)
+- [iOS 准确获取app进程启动时间点](https://blog.csdn.net/Mo_Mo123/article/details/115621742)
+- [iOS 获取app启动时间](https://blog.csdn.net/qq_21455683/article/details/123737162)
+- [iOS安全防护之sysctrl反调试](https://www.jianshu.com/p/783eea3d018d)
+
+
+
