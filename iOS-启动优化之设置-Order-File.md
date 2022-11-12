@@ -219,10 +219,12 @@ Total pre-main time: 245.15 milliseconds (100.0%)
 - [iOS App从点击到启动](https://www.jianshu.com/p/231b1cebf477)
 - [深入理解iOS App的启动过程](https://blog.csdn.net/hello_hwc/article/details/78317863)
 - [iOS App启动优化（一）—— 了解App的启动流程](https://juejin.cn/post/6844903968837992461)
+- [阿里数据iOS端启动速度优化的一些经验](https://www.jianshu.com/p/f29b59f4c2b9)
 - [系统启动时间](https://blog.csdn.net/wadahana/article/details/50315089)
 - [iOS 准确获取app进程启动时间点](https://blog.csdn.net/Mo_Mo123/article/details/115621742)
 - [iOS 获取app启动时间](https://blog.csdn.net/qq_21455683/article/details/123737162)
 - [iOS安全防护之sysctrl反调试](https://www.jianshu.com/p/783eea3d018d)
+- [iOS APP启动时间分析](https://www.jianshu.com/p/98a9963288da)
 
 
 
